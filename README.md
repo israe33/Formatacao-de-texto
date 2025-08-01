@@ -1,5 +1,4 @@
 # Formatação de Texto em HTML
-Tendo a aula sobre formatação de texto, fiz um pequeno treino sobre o assunto.
 
 Este é um exemplo básico de uma página HTML criada para demonstrar a formatação de texto.
 
